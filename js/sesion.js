@@ -1,5 +1,5 @@
 const usuarios = [
-    { user: 'kevinkenk2', password: '9929015' },
+    { user: 'gabo', password: '2311' },
     { user: 'luis', password: '123' },  
 ];
 
@@ -19,4 +19,5 @@ function inicioSesion(){
     else{
         alert("ACCESO DENEGADO");
     }
+
 }
